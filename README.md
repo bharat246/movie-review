@@ -1,18 +1,44 @@
-# React + Vite
+# Movie Review App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Movie Review Application built with React JS, Tailwind CSS, and OMDb API. Users can search movies, view detailed information, browse movie listings, and rate movies using a star-based rating system.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Movie Listings
+- Display movies fetched from OMDb API
+- Show movie poster, title, and release year
+- Responsive card layout
 
-## React Compiler
+### Search Movies
+- Search movies by title
+- Dynamic movie fetching from API
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Movie Details
+- Click on a movie poster to view details
+- View:
+  - Movie Title
+  - Poster
+  - Release Year
+  - Genre
+  - Actors
+  - IMDb Rating
+  - Plot Summary
 
-Note: This will impact Vite dev & build performances.
 
-## Expanding the ESLint configuration
+### Pagination
+- Previous and Next page navigation
+- Easy browsing of movie results
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React JS
+- Tailwind CSS
+- React Hooks
+- OMDb API
+
+
+## API Used
+
+OMDb API
+
+https://www.omdbapi.com/
